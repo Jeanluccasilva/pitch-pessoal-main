@@ -35,3 +35,29 @@ if (checkbox) {
         localStorage.setItem('tema-jeanlucca', novoTema);
     });
 }
+
+    // Função para calcular a idade com base na data de nascimento //
+const dataNascimento = new Date(2001, 8, 3);
+// Exemplo: 25 de setembro de 2001
+// No JavaScript, janeiro é 0 e setembro é 8.
+
+const hoje = new Date();
+
+let idade = hoje.getFullYear() - dataNascimento.getFullYear();
+
+const fezAniversarioNesteAno =
+    hoje.getMonth() > dataNascimento.getMonth() ||
+    (
+        hoje.getMonth() === dataNascimento.getMonth() &&
+        hoje.getDate() >= dataNascimento.getDate()
+    );
+
+if (!fezAniversarioNesteAno) {
+    idade--;
+}
+
+const elementoIdade = document.getElementById("idade");
+
+if (elementoIdade) {
+    elementoIdade.textContent = idade;
+}
