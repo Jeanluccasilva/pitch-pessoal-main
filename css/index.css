@@ -599,44 +599,35 @@ body::after {
     line-height: 1.5;
 }
 
-.skills-list a {
+.skills-list a,
+.skills-list a:visited,
+.highlight-card .project-links a,
+.highlight-card .project-links a:visited {
+    display: inline-block;
     padding: 10px 16px;
-    color: var(--text-primary);
-    font-weight: 700;
-    font-size: 0.95rem;
-    text-decoration: none;
-    background: var(--bg-card);
-    border: 1px solid var(--border-glass);
+    color: #ffffff;
+    background: linear-gradient(135deg, var(--accent), var(--accent-secondary));
+    border: 0;
     border-radius: 999px;
-    backdrop-filter: blur(18px) saturate(160%);
-    -webkit-backdrop-filter: blur(18px) saturate(160%);
-    transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease;
+    font-weight: 700;
+    line-height: 1.2;
+    text-decoration: none;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .skills-list a:hover,
-.skills-list a:focus-visible {
-    transform: translateY(-3px);
-    background: rgba(0, 122, 255, 0.16);
-    border-color: rgba(0, 122, 255, 0.45);
+.skills-list a:focus-visible,
+.highlight-card .project-links a:hover,
+.highlight-card .project-links a:focus-visible {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(0, 122, 255, 0.35);
+    text-decoration: none;
     outline: none;
 }
 
 .highlight-card .project-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px 16px;
+    gap: 10px;
     margin-top: 18px;
 }
-
-.highlight-card .project-links a {
-    color: #6cb6ff;
-    font-weight: 700;
-    text-decoration: none;
-}
-
-.highlight-card .project-links a:hover,
-.highlight-card .project-links a:focus-visible {
-    text-decoration: underline;
-    outline: none;
-}
-
