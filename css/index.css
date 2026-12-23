@@ -73,23 +73,64 @@ body::after {
     position: fixed;
     width: 380px;
     height: 380px;
-    border-radius: 50%;
-    filter: blur(12px);
-    opacity: 0.28;
+    border-radius: 42% 58% 63% 37% / 45% 42% 58% 55%;
+    filter: blur(28px);
     z-index: -1;
     pointer-events: none;
+    will-change: transform, border-radius;
 }
 
 body::before {
     background: #007aff;
     top: -120px;
     left: -120px;
+    opacity: 0.24;
+    animation: bolha-liquida-azul 18s ease-in-out infinite alternate;
 }
 
 body::after {
     background: #af52de;
     bottom: -140px;
     right: -120px;
+    opacity: 0.20;
+    animation: bolha-liquida-roxa 22s ease-in-out infinite alternate;
+}
+
+@keyframes bolha-liquida-azul {
+    0% {
+        transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
+        border-radius: 42% 58% 63% 37% / 45% 42% 58% 55%;
+    }
+    50% {
+        transform: translate3d(70px, 55px, 0) scale(1.08, 0.94) rotate(18deg);
+        border-radius: 58% 42% 38% 62% / 52% 64% 36% 48%;
+    }
+    100% {
+        transform: translate3d(25px, 110px, 0) scale(0.96, 1.1) rotate(-12deg);
+        border-radius: 36% 64% 55% 45% / 62% 38% 62% 38%;
+    }
+}
+
+@keyframes bolha-liquida-roxa {
+    0% {
+        transform: translate3d(0, 0, 0) scale(1) rotate(0deg);
+        border-radius: 55% 45% 42% 58% / 48% 58% 42% 52%;
+    }
+    50% {
+        transform: translate3d(-75px, -60px, 0) scale(1.1, 0.93) rotate(-16deg);
+        border-radius: 38% 62% 60% 40% / 64% 36% 58% 42%;
+    }
+    100% {
+        transform: translate3d(-30px, -115px, 0) scale(0.95, 1.08) rotate(14deg);
+        border-radius: 63% 37% 45% 55% / 40% 62% 38% 60%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body::before,
+    body::after {
+        animation: none;
+    }
 }
 
 /* Header translúcido */
