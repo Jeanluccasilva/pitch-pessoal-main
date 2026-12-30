@@ -354,3 +354,74 @@ body::after {
         padding: 22px;
     }
 }
+
+/* Novas seções da página Sobre Mim */
+.info {
+    display: block;
+    background: var(--bg-card);
+    border: 1px solid var(--border-glass);
+    border-radius: 28px;
+    padding: 30px;
+    margin: 24px 0;
+    box-shadow: 0 16px 45px rgba(0, 0, 0, 0.12);
+    backdrop-filter: blur(22px) saturate(160%);
+    -webkit-backdrop-filter: blur(22px) saturate(160%);
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        border 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.info:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 24px 65px rgba(0, 122, 255, 0.18);
+}
+
+.info h1 {
+    margin-bottom: 20px;
+}
+
+.info h2 {
+    padding: 8px 0;
+}
+
+.info h2 a {
+    color: var(--accent);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.info h2 a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 720px) {
+    .info {
+        padding: 22px;
+    }
+}
+
+/* Botão flutuante do WhatsApp */
+.whatsapp-float {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 1000;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #25d366;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    text-decoration: none;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.08);
+}
