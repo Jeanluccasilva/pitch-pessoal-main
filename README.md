@@ -14,7 +14,7 @@ Também tem um botão para alternar entre o modo claro e o escuro. A escolha fic
 
 ## Como foi feito
 
-Fiz o site com HTML, CSS e JavaScript puro, sem framework. O JavaScript fica nas próprias páginas e cuida da troca de tema e do cálculo da idade.
+Fiz o site com HTML, CSS e JavaScript puro, sem framework. O JavaScript cuida da troca de tema e do cálculo da idade.
 
 ## Estrutura
 
@@ -27,11 +27,12 @@ Fiz o site com HTML, CSS e JavaScript puro, sem framework. O JavaScript fica nas
 │   ├── style.css
 │   ├── sobremim.css
 │   └── projetos.css
-├── imagens/
-└── arquivos/
+├── img/
+└── script/
+    └── script.js
 ```
 
-Cada página tem seu próprio arquivo de estilo dentro da pasta `css/`. As imagens ficam em `imagens/` e os arquivos do site em `arquivos/`.
+Cada página tem seu próprio arquivo de estilo dentro da pasta `css/`. As imagens ficam em `img/` e o JavaScript em `script/script.js`.
 
 ## Tecnologias e recursos externos
 
