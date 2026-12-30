@@ -5,8 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>JeanLucca.dev</title>
     <link rel="stylesheet" href="css/sobremim.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
+    <script>
+        if (localStorage.getItem("tema-jeanlucca") === "dark") {
+            document.body.classList.add("dark");
+        }
+    </script>
     <header id="cabecalho">
         <nav id="menu">
             <ul>
@@ -74,9 +80,9 @@
     <a class="whatsapp-float" href="https://wa.me/5515988351828" target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp">
         <i class="fab fa-whatsapp"></i>
     </a>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="js/darkmode.js"></script>
-    <script src="js/idade.js"></script>
+    
+    <script src="script/script.js"></script>
+    
     <div class="bolha"></div>
     <div class="bolha"></div>
     <div class="bolha"></div>
